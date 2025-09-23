@@ -12,10 +12,6 @@ Dynum is a desktop virtual assistant powered by large language models. It execut
 
 Dynum aims to evolve beyond simple task execution. Future versions will introduce ChatGPT-like conversational intelligence to your desktop—enabling smarter, more human-like interactions with your computer.
 
-## Installation
-
->  This project is in early development. Installation instructions will be provided in a future release.
-
 ## Usage
 
 1. Launch the Dynum desktop app.
